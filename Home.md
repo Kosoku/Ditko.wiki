@@ -1,4 +1,4 @@
 - [Macros](https://github.com/Kosoku/Ditko/wiki/Macros)
 - [Functions](https://github.com/Kosoku/Ditko/wiki/Functions)
-- Categories
+- [Categories](https://github.com/Kosoku/Ditko/wiki/Categories)
 - Classes
