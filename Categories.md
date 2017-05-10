@@ -27,3 +27,18 @@ UIBarButtonItem *item = [UIBarButtonItem KDI_barButtonItemWithTitle:@"Action!" s
     // take action when the bar button item is tapped!
 }];
 ```
+
+***
+
+[UIControl+KDIExtensions.h](https://github.com/Kosoku/Ditko/blob/master/Ditko/iOS/UIControl%2BKDIExtensions.h)
+
+Block based extensions for `UIControl` to replace the usual target/action pattern. The invoked block passes back the receiver and the `UIControlEvents` that triggered the block. When this is used on `tvOS`, if you pass `UIControlEventTouchUpInside` for the *controlEvents* parameter, it will automatically replace it with `UIControlEventPrimaryActionTriggered`.
+
+```objc
+UIButton *button = [UIButton buttonWithType:UIButtonTypeSystem];
+
+[button setTitle:@"Action!" forState:UIControlStateNormal];
+[button KDI_addBlock:^(__kindof UIControl *control, UIControlEvents controlEvents){
+    // do something when the button is tapped
+} forControlEvents:UIControlEventTouchUpInside];
+```
