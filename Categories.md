@@ -42,3 +42,17 @@ UIButton *button = [UIButton buttonWithType:UIButtonTypeSystem];
     // do something when the button is tapped
 } forControlEvents:UIControlEventTouchUpInside];
 ```
+
+***
+
+[NSControl+KDIExtensions.h](https://github.com/Kosoku/Ditko/blob/master/Ditko/macOS/NSControl%2BKDIExtensions.h)
+
+Block based extensions to replace the usual target/action pattern.
+
+```objc
+NSButton *button = [NSButton KDI_buttonWithTitle:@"Action!" bezelStyle:NSBezelStyleRounded];
+
+[button setKDI_block:^(__kindof NSControl *control){
+    // do something when the button is clicked
+}];
+```
