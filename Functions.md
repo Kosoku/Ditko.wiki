@@ -1,0 +1,3 @@
+[KDIFunctions.h](https://github.com/Kosoku/Ditko/blob/master/Ditko/KDIFunctions.h)
+
+`KDICGSizeAdjustedForMainScreenScale` returns a size appropriately scaled for the device screen, which is useful when dealing with images or APIs that expect a size to be specified in pixels instead of points. For example, `KDICGSizeAdjustedForMainScreenScale(CGSizeMake(16,16))` would return `CGSizeMake(32,32)` on a retina device.
