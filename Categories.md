@@ -15,3 +15,15 @@ UIColor *white = [UIColor KDI_colorWithHexadecimalString:@"#ffff"];
 
 white = KDIColorHexadecimal(@"ffff");
 ```
+
+***
+
+[UIBarButtonItem+KDIExtensions.h](https://github.com/Kosoku/Ditko/blob/master/Ditko/iOS/UIBarButtonItem%2BKDIExtensions.h)
+
+Convenience constructors and block based extensions to replace the usual target/action pattern. The constructors that take a `KDIUIBarButtonItemBlock` parameter will set the `KDI_block` property of the returned `UIBarButtonItem`.
+
+```objc
+UIBarButtonItem *item = [UIBarButtonItem KDI_barButtonItemWithTitle:@"Action!" style:UIBarButtonItemStyleDone block:^(__kindof UIBarButtonItem *barButtonItem){
+    // take action when the bar button item is tapped!
+}];
+```
